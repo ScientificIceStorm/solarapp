@@ -1,0 +1,29 @@
+{
+  "activityEntities" : [
+    "projectCreated",
+    [
+      {
+        "createdDate" : "2023-05-30T14:14:18Z",
+        "event" : "projectCreated",
+        "id" : "A2C19F2F-A4E4-4440-A121-8B7038B396BF",
+        "subtitle" : "AdamScore",
+        "title" : "Project Created"
+      }
+    ]
+  ],
+  "authorName" : "William Castro",
+  "createdDate" : "2023-05-30T14:14:18Z",
+  "description" : "Predict a VRC team’s overall performance based on certain performance metrics and human scouting data.",
+  "id" : "BAF698C3-3840-475D-9AE9-A2144FFF9093",
+  "license" : "",
+  "location" : "",
+  "modifiedDate" : "2023-05-30T14:14:18Z",
+  "projectName" : "AdamScore",
+  "settingsEntity" : {
+    "snapshotOnExtendTraining" : true,
+    "snapshotOnResumeTraining" : false
+  },
+  "taskType" : "generalClassifier",
+  "title" : "Tabular Classification",
+  "version" : "1.1"
+}
